@@ -1,0 +1,130 @@
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+#ff{
+    margin-bottom: 35px;
+    margin-left: 290px;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    background-color: rgba(12, 156, 108, 0.95);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 8%;
+    font-family: 'Arial', sans-serif;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+    font-size:1.5rem;
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    color:black;
+    transition: color 0.3s ease;
+}
+.nav-links a:hover{
+color:white;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    height: 5vh;
+    font-size: 4rem;
+    font-family: 'Arial', cursive;
+    margin-left: 15%;
+}
+
+h1 {
+    font-size: 3rem;
+    font-family: 'Arial', sans-serif;
+    color:rgb(28, 76, 76);
+    text-align: center;
+}
+
+h3 {
+    font-size: 2rem;
+    font-family: 'Arial', sans-serif;
+    color:darkcyan;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    background-color:rgb(215, 248, 217);
+}
+
+form {
+    font-size:2.5rem;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+form button,
+form input,
+form select,
+form textarea {
+    font-size: inherit;
+
+}
+
+textarea {
+    vertical-align: top;
+}
+
+button{
+    font-size: 2rem;
+    padding: 0.5rem 1rem;
+    color: rgb(0, 0, 0);
+    background-color: rgba(99, 175, 104, 0.816);
+    border: 2px black solid;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:active{
+    background-color: #015837;
+}
+.menu-items{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    margin-bottom: 50px;
+}
+.menu{
+    display:flex;
+    justify-content: start;
+    align-items:center;
+    width:1400px;
+    height:250px;
+    background-color: rgba(187, 252, 163, 0.751);
+    border-radius: 25px;
+    border:8px rgb(37, 99, 5) solid;
+}
+.menu img{
+    margin-left: 2rem;
+     margin-right: 1.5rem;
+
+} 
+ p{
+color:rgb(11, 54, 23);
+    font-size: 1.7rem;
+}
+.contact{
+    font-size: 1.5rem;
+    margin-left: 2rem;
+}
+
+
