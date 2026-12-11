@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip_calculator</title>
+    <style>
+        body{
+            background-color: rgb(210, 252, 238);
+        }
+        h1{
+            margin-left: 650px;
+            text-decoration: underline;
+        }
+        .card_outline{
+            margin-left:570px;
+            background-color: white;
+            width: 350px;
+            height: 350px;
+            border: 2px solid gray;
+            border-radius: 25px;
+        }
+        .card{
+            display:flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: start;
+            margin-left: 25px;
+            font-size: 30px;
+            font-weight: 600;
+        }
+        #ba{
+            margin-top: 20px;
+        }
+        input[type="text"]{
+            width:250px;
+            height: 35px;
+            border-radius: 8px;
+            border: 2px solid black;
+            font-size: large;
+            margin-top: 7px;
+        }
+        p{
+            margin-left:22px;
+        }
+        button{
+            height: 50px;
+            width:250px;
+            background-color: rgb(118, 244, 118);
+            border-radius: 10px;
+            font-size:30px ;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tip calculator</h1>
+    <div class="card_outline" id="co">
+<div class="card">
+    <label id="ba">Enter the bill amount:</label>
+    <input type="text" id="billamount" name="amount" placeholder="Enter the total bill amount"><br>
+    <label>Enter the tip percentage:</label>
+    <input type="text" id="tip" placeholder="Enter tip percentage value="tip"><br>
+    <button onclick="tipcalculator()" type="button">Calulate the tip</button><br>
+    <p id="display_tip"></p>
+</div>
+    </div>
+    <script>
+        function tipcalculator(){
+           let a=document.getElementById("tip").value.replace("%","");
+            let amount=Number(document.getElementById("billamount").value);
+            let tips=Number(a);
+            let tipcalc= amount*(tips/100);
+            let final= amount + tipcalc;
+            let display=document.getElementById("display_tip");
+            display.innerHTML = "The final amount is "+ final.toFixed(2) +" Rupees";
+           document.getElementById("co").style.height = "500px";
+                }
+    </script>
+</body>
+</html>
