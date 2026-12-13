@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        div{
+            border: 2px solid black;
+            height: 100px;
+            width: 400px;
+        }
+        button{
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+   <h1>colour</h1>
+   <button>Generate colour</button>
+   <div>this is a div</div>
+    <script > let btn= document.querySelector("button");
+ btn.addEventListener("click", function(){
+let r= Math.floor((Math.random()*255));
+    let g= Math.floor((Math.random()*255));
+ let b= Math.floor((Math.random()*255));
+ let div=document.querySelector("div");
+ let h1=document.querySelector("h1");
+ randomcolor="rgb("+r+","+g+","+b+")";
+ div.style.backgroundColor=randomcolor; 
+ h1.innerText= randomcolor;
+ });
+ </script>
+</body>
+</html>
